@@ -7,6 +7,7 @@ from data and models to evaluation and reliable pipelines.
 **Currently**
 - ML research collaborator at the Institute of Physics Belgrade: co-author of a study on
   Raman spectroscopy and trainable neural models for non-invasive quality assessment (manuscript in preparation)
-- Researching how search agents verify their own answers (information retrieval + LLMs)
+- Researching how search agents verify their own answers (information retrieval + LLMs):
+  [retrieval-confirmation-bias](https://github.com/ognjenmark/retrieval-confirmation-bias)
 
 [LinkedIn](https://www.linkedin.com/in/ognjenmark) · [Email](mailto:ognjen.mark03@gmail.com)

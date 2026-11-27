@@ -10,6 +10,11 @@ from data and models to evaluation and reliable pipelines.
 - Researching how search agents verify their own answers (information retrieval + LLMs):
   [retrieval-confirmation-bias](https://github.com/ognjenmark/retrieval-confirmation-bias)
 
-**Tech:** Python · PyTorch · pandas · NumPy · information retrieval (BM25) · local LLMs (llama.cpp) · C++ · LLVM · Qt
+**Tech**
+- **Languages:** Python, C++, SQL
+- **ML:** PyTorch, scikit-learn, Hugging Face (Transformers, Datasets, Tokenizers), LoRA, model evaluation
+- **LLM systems:** LLM APIs, RAG, embeddings, multi-agent pipelines
+- **Data:** pandas, NumPy, Matplotlib, Seaborn, Jupyter
+- **Tools:** Git, Linux, Docker
 
 [LinkedIn](https://www.linkedin.com/in/ognjenmark) · [Email](mailto:ognjen.mark03@gmail.com)
